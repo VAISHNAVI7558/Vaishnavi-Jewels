@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel - Vaishnavi Jewels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">💎 Vaishnavi Jewels Admin</div>
+</nav>
+
+<div class="login-container">
+
+    <h2>Add Product</h2>
+
+    <form action="http://127.0.0.1:5000/add_product" method="POST">
+
+        <input type="text" name="product_name"
+        placeholder="Product Name" required>
+
+        <input type="number" name="price"
+        placeholder="Price" required>
+
+        <input type="text" name="image"
+        placeholder="Image Name (ring.jpg)" required>
+
+        <button type="submit">Add Product</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
